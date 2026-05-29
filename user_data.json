@@ -1,0 +1,9 @@
+{
+  "age": 30,
+  "monthly_income": 100000.0,
+  "monthly_expenses": 55000.0,
+  "basic_salary": 50000.0,
+  "total_debt": 325000.0,
+  "current_investments": 500000.0,
+  "risk_tolerance": "Balanced"
+}
